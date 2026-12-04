@@ -2,7 +2,7 @@
 
 > 把客户背景、沟通承诺、下一步任务和续约结果连接起来，支持销售持续跟进、主管推动执行，以及人员交接。
 
-[返回作品集首页](../README.md) · [阅读 FinCheck 案例](../fincheck/README.md)
+[返回作品集首页](../README.md) · [阅读研簿案例](../fincheck/README.md)
 
 **快速导航：** [项目概览](#overview) · [业务与流程](#workflow) · [三个核心决策](#decisions) · [价值与反思](#value) · [深入阅读](#details)
 
@@ -199,4 +199,4 @@
 
 ---
 
-[返回作品集首页](../README.md) · [阅读 FinCheck 案例](../fincheck/README.md)
+[返回作品集首页](../README.md) · [阅读研簿案例](../fincheck/README.md)
